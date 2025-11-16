@@ -7,7 +7,7 @@ spec:
   parentRefs:
     - name: main-gateway
   hostnames:
-    - "fullstack.test"
+    - "fullstack1.test"
   rules:
     - matches:
         - path:
